@@ -8,7 +8,6 @@ This README is used to document the submission of an innovative idea process.
 To have a picture of the current situation, a high level AS-IS process is created with BPMN 2.0. Together with the decision table, this AS-IS process is allready executable but requires a lot of human interaction. To reduce human tasks, the process is then digitalized and every step of digitalization is documented (TO-BE Digitalized).
 
 ## AS-IS Highlevel Process
-//![](https://github.com/DigiBP/.......
 
 1.	step 1
 2.	step 2 <br>
@@ -28,7 +27,7 @@ By submitting the google form, the applicant submittes XX variables.
 
 
 ## TO-BE Digitalized Process
-![](https://github.com/DigiBP/Chranz/ (( blob/master/Wiki/Process%20Model_v1-9-Health%20Insurance%20Application.jpeg?raw=true)))
+
 ![to-be process Chranz](https://github.com/valeriia111/Chranz/blob/patch-1/to-be%20process%20Chranz.png)
 
 1.	The submitter opens the google form link .... and fills out the innovative idea submission form. (By pressing the send button, it will be sent via Integromat (HTTP) to the digibp herokuapp with all relevant variables.)
@@ -47,7 +46,7 @@ The innovation will only be accepted if...
 
 ## Integrations
 The process starts with a google form filled out by a customer.
-![ApplicationForm](https://github.com/DigiBP/Chranz ((/blob/master/Wiki/Integration1.png) ))
+
 <br>
 <br>
 
