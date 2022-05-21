@@ -3,60 +3,83 @@
 [![License](http://img.shields.io/:license-apache-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
 [![Deploy to Heroku](https://img.shields.io/badge/deploy%20to-Heroku-6762a6.svg?longCache=true)](https://heroku.com/deploy)
 
-This README is used to document the submission of an innovative idea process. 
-
-To have a picture of the current situation, a high level AS-IS process is created with BPMN 2.0. Together with the decision table, this AS-IS process is allready executable but requires a lot of human interaction. To reduce human tasks, the process is then digitalized and every step of digitalization is documented (TO-BE Digitalized).
-
-## AS-IS Highlevel Process
-
-1.	step 1
-2.	step 2 <br>
-•	xxx <br>
-•	xxx <br>
-•	xxx <br>
-The innovetive idea will only be accepted if... then goes to...
-3.	step 3 <br>
-
-## Google Forms
-xxx <br>
-
-## Decision Table
-The decision table "NAME"...
-By submitting the google form, the applicant submittes XX variables. 
-<br>
+This page is used to document the results of a group projects at the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
 
 
-## TO-BE Digitalized Process
+# Introduction 
 
-![to-be process Chranz](https://github.com/valeriia111/Chranz/blob/patch-1/to-be%20process%20Chranz.png)
+Chranz AG is an SME and works in the banking industry. Chranz AG provides various services for regional banks in areas such as legal, IT management, controlling, risk management and marketing.  
 
-1.	The submitter opens the google form link .... and fills out the innovative idea submission form. (By pressing the send button, it will be sent via Integromat (HTTP) to the digibp herokuapp with all relevant variables.)
-2.	Integromat sends a confirmation email to the submitter.
-3.	xxx
-4.	xxx
-5.	xxx
-6.	Camunda executes the decision table "xxx" The decision table uses different input variables from the form ( e.g. xxxxx). According to the variable there are three possible outputs: <br>
-•	xxx <br>
-•	xxx <br>
-•	xxx <br>
-The innovation will only be accepted if...
+With the created platform Chranz AG takes over the orchestration of different suppliers and ensures that the bank itself can concentrate in doing banking. The banks themselves can benefit from the larger community by sharing costs and regular exchanges among like-minded people.  
 
-4.	If the application has been accepted Integromat ....
+It is also important to develop the platform further in order to remain competitive. For this reason, an Innovation Board was founded at Chranz AG. This is led by an Innovation Manager of Chranz AG. However, all employees of Chranz AG and also the customer banks can bring new inputs.  
+
+ 
+
+# As-Is Process  
+
+Nevertheless, the process is still unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation.  
+
+_IMG GOES HERE_
+
+_plus short description of the img_
+
+## Issues: 
+
+* Quality of request 
+
+* Unstructured by E-Mail with bad information content 
+
+* Must-information are often not covered 
+
+* Innovation ideas are listed on a PowerPoint 
+
+* High error rate due to manual work (forgotten, not current) 
+
+* Unclear where the request is 
+
+* The requester get only an information when the idea was cancelled 
+
+* For the manager in Chranz AG sometimes it is not always clear which request are open and where they are 
+
+* No clear rule for decision 
+
+* Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
 
 
-## Integrations
-The process starts with a google form filled out by a customer.
+To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
 
-<br>
-<br>
+# Digitalized Process 
 
-## Live Presentation
-Following gif illustrates the running process:
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured.  
+
+Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
+
+To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.  
+
+To make the process more transparent, the system then checks the request according to defined criteria and decides whether the topic must be rejected or checked in more detail. Depending on the topic, the request is forwarded to another business analyst. The client is informed of the decision by e-mail. All checks and forwarding are automated.  
+
+The assessment by the business analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.  
+
+Also after the decision about the feasibility will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.  
+
+At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
+
+**Positive **
+
+* The request is standardized and necessary information are communicated 
+
+* For each request it can be checked in camunda where it is 
+
+* The requester is informed regularly per Mail about the status 
+
+* The decisions for a cancellation or go further are clear defined 
+
+**Negative **
+
+* Process time could not be reduced as the Innovation Board is needed for final positive decision 
+
+* xxx
 
 
-## Maintainer
-- [Digitalisation of Business Processes](https://github.com/digibp)
-
-## License
-- [Apache License, Version 2.0](https://github.com/DigiBP/digibp-archetype-camunda-boot/blob/master/LICENSE)
 
