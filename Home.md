@@ -71,7 +71,7 @@ Also after the decision about the feasibility will be informed automatically aga
 
 At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
 
-**Positive **
+**Positive**
 
 * The request is standardized and necessary information are communicated 
 
