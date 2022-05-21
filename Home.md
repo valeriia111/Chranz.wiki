@@ -5,6 +5,8 @@
 
 This page is used to document the results of a group projects at the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
 
+Authors: (should be mentioned here?)
+
 
 # Introduction 
 
@@ -53,6 +55,10 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured.  
 
+The new digitalized process is shown on the following Figure.  
+
+![Digitalized to-be process Chranz](https://github.com/valeriia111/Chranz/blob/patch-1/to-be%20process%20Chranz.png)
+
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
 
 To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.  
@@ -75,11 +81,15 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 
 * The decisions for a cancellation or go further are clear defined 
 
-**Negative **
+**Negative**
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision 
 
 * xxx
+
+# XXX
+
+# Conclusion
 
 
 
